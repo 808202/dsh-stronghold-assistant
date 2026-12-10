@@ -1,5 +1,7 @@
 # NOTICE
 
+Copyright 2026 DSH 卫戍助手 contributors.
+
 本项目以 [Apache License 2.0](LICENSE) 发布，但以下第三方项目、资料和游戏 IP 不在本项目许可证范围内。
 
 ## 第三方项目

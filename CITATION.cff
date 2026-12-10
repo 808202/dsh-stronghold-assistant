@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "如果这份文档或演示对你的项目有帮助，可以这样引用。"
+title: "DSH 卫戍助手：文档与演示"
+abstract: "DSH 桌宠插件中的《明日方舟》卫戍协议陪玩子项目：只读屏幕、事件提醒、路线覆盖层与只读面板的设计文档和概念演示。"
+type: software
+license: Apache-2.0
+authors:
+  - name: "DSH 卫戍助手 contributors"
+version: "0.1.0"
+date-released: "2026-12-10"
+keywords:
+  - "Arknights"
+  - "Stronghold Protocol"
+  - "DSH"
+  - "desktop pet"
+  - "OCR"
+  - "route overlay"

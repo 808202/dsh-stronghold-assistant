@@ -1,0 +1,38 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Runtime data (never publish screenshots, PIDs, local bus)
+bus/
+runtime/
+*.pid
+*.tmp
+*.bak
+
+# Secrets / local config
+*secret*
+*token*
+*.key
+*.pem
+config.local.*
+
+# Generated demo frames (keep final gif/png only)
+assets/frames/
+
+# Agent temp
+.tmp-tool-results/

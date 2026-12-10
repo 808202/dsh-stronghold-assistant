@@ -7,4 +7,6 @@
 - 页面是**概念演示**，不是实机录屏；
 - 所有路线、回合、怪组都是示意数据，不包含游戏素材。
 
-如果要发布到 GitHub Pages，在仓库 Settings → Pages 里把根目录或 `/docs` 设为源即可；`demo/index.html` 也可以单独作为静态页部署。
+在线演示：<https://808202.github.io/dsh-stronghold-assistant/demo/>
+
+本仓库已开启 GitHub Pages（源为 `main` 根目录）；`demo/index.html` 也可以单独作为静态页部署。

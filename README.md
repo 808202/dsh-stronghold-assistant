@@ -10,6 +10,7 @@
 [![Status](https://img.shields.io/badge/status-docs%20%2B%20demo-orange.svg)](docs/roadmap.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D4.svg)](docs/faq.md)
 [![DSH](https://img.shields.io/badge/DSH-DeepSeek%20Harness-6b4cff.svg)](https://github.com/PC2005-cloud/dsh-pet)
+[![Pages](https://img.shields.io/badge/GitHub%20Pages-在线演示-38e8ff.svg)](https://808202.github.io/dsh-stronghold-assistant/)
 
 [项目介绍](#项目介绍) · [功能](#它现在能做什么) · [路线规则](#路线覆盖层为什么不是一条线) · [演示](#演示) · [文档](#文档地图) · [路线图](docs/roadmap.md)
 
@@ -126,6 +127,8 @@ m02 第 4 回合的原始关卡里，飞行动作是：
 
 > 下面是**概念演示**，不是实机录屏。  
 > 真实游戏画面、账号信息和本机路径不会进仓库；示意图只表达交互和路线层级。
+
+**在线打开：** <https://808202.github.io/dsh-stronghold-assistant/demo/>
 
 ![路线覆盖层概念演示](assets/demo-route.gif)
 
